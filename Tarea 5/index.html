@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Registro - Sede electrónica de Educación</title>
+    <link rel="stylesheet" href="css/formulario.css">
+    <script src="js/formulario.js" defer></script>
+</head>
+<body>
+    <main class="contenedor">
+        <h1>Formulario de registro</h1>
+        <p class="obligatorios">Los campos marcados con * son obligatorios.</p>
+
+        <form id="formulario-registro" novalidate>
+            <fieldset>
+                <legend>Datos del usuario</legend>
+
+                <div class="campo">
+                    <label for="nombre">* Nombre:</label>
+                    <input id="nombre" name="nombre" type="text" placeholder="Ej.: Ana" required>
+                </div>
+
+                <div class="campo">
+                    <label for="primer-apellido">* Primer apellido:</label>
+                    <input id="primer-apellido" name="primerApellido" type="text" placeholder="Ej.: García" required>
+                </div>
+
+                <div class="campo">
+                    <label for="segundo-apellido">Segundo apellido:</label>
+                    <input id="segundo-apellido" name="segundoApellido" type="text" placeholder="Ej.: López">
+                </div>
+
+                <div class="campo">
+                    <label for="fecha-nacimiento">* Fecha de nacimiento:</label>
+                    <input id="fecha-nacimiento" name="fechaNacimiento" type="text" placeholder="dd/mm/aaaa" maxlength="10" required>
+                </div>
+
+                <div class="campo">
+                    <label for="tipo-documento">* Tipo de documento:</label>
+                    <select id="tipo-documento" name="tipoDocumento" required>
+                        <option value="DNI">DNI</option>
+                        <option value="NIE">NIE</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label id="documento-label" for="documento">* DNI:</label>
+                    <input id="documento" name="documento" type="text" placeholder="12345678Z" maxlength="9" required>
+                </div>
+
+                <div class="campo">
+                    <label id="soporte-label" for="numero-soporte">* Número de soporte/IDESP:</label>
+                    <input id="numero-soporte" name="numeroSoporte" type="text" placeholder="Ej.: A123456789" required>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Acceso y comunicaciones</legend>
+
+                <div class="campo">
+                    <label for="contrasena">* Contraseña:</label>
+                    <input id="contrasena" name="contrasena" type="password" minlength="13" placeholder="Más de 12 caracteres" required>
+                </div>
+
+                <div class="campo">
+                    <label for="repetir-contrasena">* Repetir contraseña:</label>
+                    <input id="repetir-contrasena" name="repetirContrasena" type="password" minlength="13" placeholder="Repita la contraseña" required>
+                </div>
+
+                <div class="campo">
+                    <label for="correo">* Correo electrónico:</label>
+                    <input id="correo" name="correo" type="email" placeholder="nombre@ejemplo.com" required>
+                </div>
+
+                <div class="campo">
+                    <label for="telefono">* Teléfono móvil:</label>
+                    <input id="telefono" name="telefono" type="tel" placeholder="+34612345678" maxlength="16" required>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Declaraciones</legend>
+                <label class="consentimiento">
+                    <input id="consentimiento" name="consentimiento" type="checkbox" required>
+                    * Declaro que los datos son ciertos y doy mi consentimiento para el tratamiento de mis datos personales.
+                </label>
+                <p>
+                    La información básica puede consultarse en
+                    <a href="https://sede.educacion.gob.es/registro-electronico/proteccion-datos" target="_blank" rel="noopener noreferrer">
+                        el portal de protección de datos
+                    </a>.
+                </p>
+            </fieldset>
+
+            <div id="errores" class="errores" role="alert" aria-live="assertive"></div>
+            <button type="submit">Enviar solicitud de registro</button>
+        </form>
+    </main>
+</body>
+</html>
