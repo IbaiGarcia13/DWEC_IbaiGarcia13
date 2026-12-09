@@ -11,7 +11,6 @@ body {
 
 .contenedor {
     width: 760px;
-    max-width: calc(100% - 32px);
     margin: 32px auto;
     padding: 24px;
     border-radius: 8px;
@@ -101,17 +100,4 @@ button {
 
 button:hover {
     background: #143d57;
-}
-
-@media (max-width: 600px) {
-    .contenedor {
-        width: 100%;
-        margin: 0;
-        border-radius: 0;
-    }
-
-    .campo {
-        grid-template-columns: 1fr;
-        gap: 4px;
-    }
 }
